@@ -28,6 +28,7 @@ Mi objetivo: crear aplicaciones funcionales, bien estructuradas y escalables.
 | [CV Web](https://github.com/berserker012299-boop/Resume) | Currículum personal | HTML · CSS |
 | [Skyscraper Puzzle](https://github.com/berserker012299-boop/SkyCrapper-Puzlle) | Puzzle lógico | Java |
 | [Travel Dashboard](https://github.com/Erick2299/TravelDashBoard) | Dashboard de viajes | HTML · CSS |
+|[Parque tematico] (https://github.com/Erick2299/PHP-ParqueTematico.git) | Taquilla web de un parque temático | PHP 
 
 
 <br/>
