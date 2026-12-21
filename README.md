@@ -13,7 +13,7 @@
 
 Soy estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** enfocado en **backend** y aplicaciones en **Java**. Me apasiona construir proyectos prácticos para profundizar en programación orientada a objetos y entender cómo funcionan los sistemas reales, desde la lógica del servidor hasta la base de datos.
 
-Actualmente estoy aprendiendo **Spring Boot** y trabajando con bases de datos **SQL**, siguiendo buenas prácticas como la organización del código y el control de versiones con Git y GitHub.
+Actualmente estoy reforzando mis conocimientos de **Spring Boot** y trabajando con bases de datos **SQL**, siguiendo buenas prácticas como la organización del código y el control de versiones con Git y GitHub.
 
 🎯 **Busco prácticas** como desarrollador backend Java, en proyectos con APIs y bases de datos.
 
@@ -38,7 +38,7 @@ Mi objetivo: crear aplicaciones funcionales, bien estructuradas y escalables.
 ## Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-aprendiendo-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-reforzando-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
